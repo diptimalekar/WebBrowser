@@ -13,13 +13,12 @@ public class LoginTest {
 		driver.get("https://practicetestautomation.com/practice-test-login/");
 		driver.manage().window().maximize();
 		
-		
 		WebElement Logo = driver.findElement(By.xpath("//*[@id=\"login\"]/h2"));
 		boolean isLogodisplayed = Logo.isDisplayed();
 		System.out.println(isLogodisplayed);		
 		//Username 
 		  WebElement Username = driver.findElement(By.xpath("//*[@id=\"username\"]"));
-		 Username.sendKeys("student");//compilation error because sendKeys() returns nothing.
+		 Username.sendKeys("student");//
 		 System.out.println(Username.getAttribute("value"));// getting value 
 		
 		
