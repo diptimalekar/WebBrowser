@@ -20,8 +20,6 @@ public class LoginTest {
 		  WebElement Username = driver.findElement(By.xpath("//*[@id=\"username\"]"));
 		 Username.sendKeys("student");//
 		 System.out.println(Username.getAttribute("value"));// getting value 
-		
-		
 		//Pass
 		driver.findElement(By.xpath("//*[@id=\"password\"]")).sendKeys("Password123");
 		
